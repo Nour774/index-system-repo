@@ -1,33 +1,126 @@
 {
-  "genres": {
-    "1": "Action",
-    "2": "Adventure",
-    "3": "Comedy",
-    "4": "Fantasy",
-    "5": "Mystery"
-  },
-  "tags": {
-    "1": "School Life",
-    "2": "Reincarnation",
-    "3": "Strong Protagonist",
-    "4": "Magic",
-    "5": "Investigation"
-  },
+  "version": "1.0.0",
   "story_types": {
-    "1": "manga",
-    "2": "manhwa",
-    "3": "novel",
-    "4": "anime",
-    "5": "video",
-    "6": "light-novel"
+    "1": { "key": "manga", "en": "Manga", "ar": "مانغا" },
+    "2": { "key": "manhwa", "en": "Manhwa", "ar": "مانهوا" },
+    "3": { "key": "manhua", "en": "Manhua", "ar": "مانها" },
+    "4": { "key": "novel", "en": "Web Novel", "ar": "رواية ويب" },
+    "5": { "key": "light-novel", "en": "Light Novel", "ar": "رواية خفيفة" },
+    "6": { "key": "anime", "en": "Anime", "ar": "أنمي" },
+    "7": { "key": "video", "en": "Video", "ar": "فيديو" },
+    "8": { "key": "comic", "en": "Comic / Webtoon", "ar": "كوميك / ويب تون" }
   },
   "status": {
-    "1": "Ongoing",
-    "2": "Completed",
-    "3": "Hiatus"
+    "1": { "en": "Ongoing", "ar": "مستمر" },
+    "2": { "en": "Completed", "ar": "مكتمل" },
+    "3": { "en": "Hiatus", "ar": "متوقف مؤقتاً" },
+    "4": { "en": "Dropped", "ar": "متروك" },
+    "5": { "en": "Upcoming", "ar": "قادم قريباً" }
   },
   "origin": {
-    "1": "Original",
-    "2": "Translated"
+    "1": { "en": "Original", "ar": "أصلي (تأليف)" },
+    "2": { "en": "Translated", "ar": "مترجم" },
+    "3": { "en": "Adapted", "ar": "مقتبس" }
+  },
+  "formats": {
+    "1": { "en": "Black & White", "ar": "أبيض وأسود" },
+    "2": { "en": "Full Color", "ar": "ملون بالكامل" },
+    "3": { "en": "Webtoon (Long Strip)", "ar": "ويب تون (طولي)" },
+    "4": { "en": "4-Koma", "ar": "أربع خانات" },
+    "5": { "en": "Anthology", "ar": "مختارات" },
+    "6": { "en": "One-Shot", "ar": "ون شوت" }
+  },
+  "demographics": {
+    "1": { "en": "Shounen", "ar": "شونين" },
+    "2": { "en": "Seinen", "ar": "سينين" },
+    "3": { "en": "Shoujo", "ar": "شوجو" },
+    "4": { "en": "Josei", "ar": "جوسي" },
+    "5": { "en": "Kids", "ar": "أطفال" },
+    "6": { "en": "General", "ar": "عام" }
+  },
+  "age_ratings": {
+    "1": { "code": "G", "en": "All Ages", "ar": "للجميع" },
+    "2": { "code": "+13", "en": "Teens 13+", "ar": "+13 مراهقين" },
+    "3": { "code": "+16", "en": "Older Teens 16+", "ar": "+16" },
+    "4": { "code": "+18", "en": "Adults 18+", "ar": "+18 للبالغين" }
+  },
+  "languages": {
+    "1": { "code": "ar", "en": "Arabic", "ar": "العربية" },
+    "2": { "code": "en", "en": "English", "ar": "الإنجليزية" },
+    "3": { "code": "ja", "en": "Japanese", "ar": "اليابانية" },
+    "4": { "code": "ko", "en": "Korean", "ar": "الكورية" },
+    "5": { "code": "zh", "en": "Chinese", "ar": "الصينية" },
+    "6": { "code": "fr", "en": "French", "ar": "الفرنسية" },
+    "7": { "code": "es", "en": "Spanish", "ar": "الإسبانية" }
+  },
+  "source_types": {
+    "1": "tg_images",
+    "2": "tg_doc",
+    "3": "ext_urls",
+    "4": "video_streams"
+  },
+  "genres": {
+    "1": { "en": "Action", "ar": "أكشن" },
+    "2": { "en": "Adventure", "ar": "مغامرات" },
+    "3": { "en": "Fantasy", "ar": "خيال" },
+    "4": { "en": "Sci-Fi", "ar": "خيال علمي" },
+    "5": { "en": "Mystery", "ar": "غموض" },
+    "6": { "en": "Thriller", "ar": "إثارة" },
+    "7": { "en": "Horror", "ar": "رعب" },
+    "8": { "en": "Psychological", "ar": "نفسي" },
+    "9": { "en": "Drama", "ar": "دراما" },
+    "10": { "en": "Romance", "ar": "رومانسي" },
+    "11": { "en": "Comedy", "ar": "كوميديا" },
+    "12": { "en": "Slice of Life", "ar": "شريحة من الحياة" },
+    "13": { "en": "Historical", "ar": "تاريخي" },
+    "14": { "en": "Martial Arts", "ar": "فنون قتالية" },
+    "15": { "en": "Supernatural", "ar": "خارق للطبيعة" },
+    "16": { "en": "Sports", "ar": "رياضة" },
+    "17": { "en": "Mecha", "ar": "ميكا / آليات" },
+    "18": { "en": "Tragedy", "ar": "مأساة" },
+    "19": { "en": "Crime", "ar": "جريمة" },
+    "20": { "en": "Isekai", "ar": "إيسيكاي / عالم آخر" }
+  },
+  "tags": {
+    "1": { "en": "Reincarnation", "ar": "تناسخ" },
+    "2": { "en": "Regression / Time Travel", "ar": "عودة بالزمن" },
+    "3": { "en": "System / Game Elements", "ar": "نظام / عناصر ألعاب" },
+    "4": { "en": "Overpowered Protagonist", "ar": "بطل خارق القوة" },
+    "5": { "en": "Weak to Strong", "ar": "من ضعيف إلى قوي" },
+    "6": { "en": "Magic", "ar": "سحر" },
+    "7": { "en": "Cultivation", "ar": "زراعة / صقل طاقة" },
+    "8": { "en": "Dungeons & Monsters", "ar": "زنزانات ووحوش" },
+    "9": { "en": "Hunters", "ar": "صيادون" },
+    "10": { "en": "Necromancer", "ar": "مستحضر أرواح" },
+    "11": { "en": "Murim", "ar": "موريم" },
+    "12": { "en": "School Life", "ar": "حياة مدرسية" },
+    "13": { "en": "Academy", "ar": "أكاديمية" },
+    "14": { "en": "Revenge", "ar": "انتقام" },
+    "15": { "en": "Villainess", "ar": "شريرة" },
+    "16": { "en": "Nobility / Royalty", "ar": "نبلاء وملكية" },
+    "17": { "en": "Kingdom Building", "ar": "بناء مملكة" },
+    "18": { "en": "Survival", "ar": "نجاة" },
+    "19": { "en": "Post-Apocalyptic", "ar": "ما بعد الكارثة" },
+    "20": { "en": "Zombies", "ar": "زومبي" },
+    "21": { "en": "Smart Protagonist", "ar": "بطل ذكي" },
+    "22": { "en": "Antihero", "ar": "بطل مضاد" },
+    "23": { "en": "Swordsmanship", "ar": "مبارزة بالسيوف" },
+    "24": { "en": "Dragons", "ar": "تنانين" },
+    "25": { "en": "Demons", "ar": "شياطين" },
+    "26": { "en": "Gods", "ar": "آلهة" },
+    "27": { "en": "Virtual Reality", "ar": "واقع افتراضي" },
+    "28": { "en": "Alchemy / Crafting", "ar": "خيمياء وصناعة" },
+    "29": { "en": "Medical", "ar": "طبي" },
+    "30": { "en": "Cooking", "ar": "طبخ" },
+    "31": { "en": "Music", "ar": "موسيقى" },
+    "32": { "en": "Detective / Investigation", "ar": "تحقيق" },
+    "33": { "en": "Military", "ar": "عسكري" },
+    "34": { "en": "Cyberpunk", "ar": "سايبربانك" },
+    "35": { "en": "Space", "ar": "فضاء" },
+    "36": { "en": "Vampires", "ar": "مصاصو دماء" },
+    "37": { "en": "Monsters", "ar": "وحوش" },
+    "38": { "en": "Genius", "ar": "عبقري" },
+    "39": { "en": "Hidden Identity", "ar": "هوية مخفية" },
+    "40": { "en": "Adapted to Anime", "ar": "مقتبس لأنمي" }
   }
 }
